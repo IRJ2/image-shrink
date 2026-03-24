@@ -1,0 +1,14 @@
+{
+  "name": "image-shrink-app",
+  "version": "1.0.0",
+  "description": "Tool to optimize images",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Irene Rose Johnson",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^41.0.3"
+  }
+}
